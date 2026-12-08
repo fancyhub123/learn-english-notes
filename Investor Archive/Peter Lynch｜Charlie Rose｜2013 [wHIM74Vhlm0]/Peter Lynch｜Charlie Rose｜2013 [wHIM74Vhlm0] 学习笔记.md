@@ -17,12 +17,12 @@
 | retire | /rɪˈtaɪər/ | v. 退休；退下来（不及物，说 retire at the age of ...） | **retired** at the age of 46 |
 | dedicate | /ˈdɛdəkeɪt/ | v. 把（时间、精力）献给；专注于（dedicate ... to ...） | since then he **dedicated** his time and his |
 | principal | /ˈprɪnsəpəl/ | n. （美国中小学）校长（极易与 principle 原理、原则 混淆） | her father was a high school **principal** |
-| graduate | /ˈɡrædʒuˌeɪt/ | v. 毕业（graduate from 从……毕业） | is less likely to **graduate** from from |
+| graduate | /ˈɡrædʒuˌeɪt/ | v. 毕业（graduate from 从……毕业） | is less likely to **graduate** from |
 | dropout | /ˈdrɑpˌaʊt/ | n. 辍学者；中途退学的人（此处指 25 年前辍学也还能找到工作） | 25 years ago you if you were a **dropout** |
 | decent | /ˈdisənt/ | adj. 像样的；过得去的（a decent job 一份体面的工作） | **decent** job that's challenging and fun |
 | manual | /ˈmænjuəl/ | n. 说明书；操作手册（复数 manuals） | all these **manuals** are all in they're not |
 | tragedy | /ˈtrædʒədi/ | n. 悲剧；极大的不幸（此处指辍学是不可接受的悲剧） | today being a dropout is a **tragedy** and |
-| literacy | /ˈlɪtərəsi/ | n. 读写能力；识字率（此处指识字率与监狱人数的惊人相关性） | and **literacy** this amazing correlation i |
+| literacy | /ˈlɪtərəsi/ | n. 读写能力；识字率（此处指识字率与监狱人数的惊人相关性） | and **literacy** there's an amazing correlation i |
 | illiterate | /ɪˈlɪtərət/ | adj. 不识字的；文盲的（此处指监狱里约 85% 的人不识字） | 85 percent are **illiterate** it's not their |
 | passionate | /ˈpæʃənət/ | adj. 热情的；热爱的（be passionate about 对……充满热情） | **passionate** about education passionate |
 | recognize | /ˈrɛkəɡˌnaɪz/ | v. 认识到；承认（此处指先认清问题的存在） | is **recognizing** the problem i don't think |
@@ -40,16 +40,16 @@
 | comprehensible | /ˌkɑmprɪˈhɛnsəbəl/ | adj. 容易理解的；讲得清楚的（此处指用简单易懂的方式表达观点） | ideas in a simple and **comprehensible** way |
 | optimistic | /ˌɑptəˈmɪstɪk/ | adj. 乐观的（反义词 pessimistic） | as **optimistic** i found out later i almost |
 | available | /əˈveɪləbəl/ | adj. 可获得的；能查到的（指信息更公开易得） | public is so much more **available** today |
-| debt | /dɛt/ | n. 债务；负债（in debt 负债；注意 b 不发音） | eight billion in **debt** and you know they |
+| debt | /dɛt/ | n. 债务；负债（in debt 负债；注意 b 不发音） | eight billion in **debt** and they |
 | mantra | /ˈmæntrə/ | n. 信条；口头禅（investment mantra 投资信条） | believe in the investment **mantra** that |
 | access | /ˈæksɛs/ | n. 获取（信息、资源）的渠道；接触的机会（access to） | **access** to the best information in the |
-| advantage | /ədˈvæntɪdʒ/ | n. 优势；有利之处（the advantage of doing sth） | well i think the the **advantage** of |
+| advantage | /ədˈvæntɪdʒ/ | n. 优势；有利之处（the advantage of doing sth） | well i think the **advantage** of |
 | compound | /kəmˈpaʊnd/ | v. 复利增长；利滚利（compound tax-free 免税复利增值） | aside it's going to **compound** tax-free |
 | portfolio | /pɔrtˈfoʊlioʊ/ | n. 投资组合（paper portfolio 模拟/纸上组合） | exactly what i did with a real **portfolio** |
 | turnaround | /ˈtɜrnəˌraʊnd/ | n. 困境反转（的公司）；扭亏为盈（林奇六类股票之一） | really good at **turnarounds** i'm good at |
 | leverage | /ˈlɛvərɪdʒ/ | n. 杠杆；借贷放大（on leverage 用杠杆操作） | do it on **leverage** a lot of leverage |
 | offset | /ˌɔfˈsɛt/ | v. 抵消；弥补（用少数大赚抵消多次小亏） | triple occasionally it **offsets** the times |
-| dividend | /ˈdɪvəˌdɛnd/ | n. 股息；分红（常用复数） | but including **dividends** but every ten |
+| dividend | /ˈdɪvəˌdɛnd/ | n. 股息；分红（常用复数） | including **dividends** about every ten |
 
 ## Phrases
 
@@ -68,13 +68,13 @@
 | phr. in fact | /ɪn ˈfækt/ | phr. 事实上；实际上（此处用于推进或修正前面的说法） | **in fact** you'd be right a third of the |
 | phr. in terms of | /ɪn ˈtɜrmz əv/ | phr. 就……而言；在……方面（此处指不是就这次访谈而言，而是就两人的关系而言） | not **in terms of** the interview but is |
 | phr. for the most part | /fər ðə ˈmoʊst ˈpɑrt/ | phr. 大部分情况下；总的来说（此处指美国人对自己国家的医疗并不了解） | **for the most part** we don't do that about |
-| phr. balance sheet | /ˈbæləns ʃit/ | phr. 资产负债表（看负债与现金状况） | whose **balance sheet** is you know they get |
+| phr. balance sheet | /ˈbæləns ʃit/ | phr. 资产负债表（看负债与现金状况） | whose **balance sheet** is they've got |
 | phr. mutual fund | /ˈmjutʃuəl fʌnd/ | phr. 共同基金（美式互惠基金，麦哲伦基金即属此类） | but we expect **mutual funds** to know that |
 | phr. hedge fund | /ˈhɛdʒ fʌnd/ | phr. 对冲基金（可做空、可用杠杆，规则比共同基金松） | business of **hedge funds** and private |
 | phr. on the long side | /ɑn ðə ˈlɔŋ saɪd/ | phr. 在多头一侧；站在买入看涨的一方（做多能赚 5—10 倍，做空最多赚 90%） | short but being right **on the long side** |
-| phr. go up | /ˌɡoʊ ˈʌp/ | phr. （价格、股价）上涨；上升（此处指股市长期看每 40 年能涨 8 倍） | **go up** eight fold every forty you know |
+| phr. go up | /ˌɡoʊ ˈʌp/ | phr. （价格、股价）上涨；上升（此处指股市长期看每 40 年能涨 8 倍） | **go up** eight fold every forty |
 | phr. as long as | /əz ˈlɔŋ əz/ | phr. 只要（引导条件状语从句） | time **as long as** you have a lot of good |
-| phr. in one's mind's eye | /ɪn wʌnz ˈmaɪndz aɪ/ | phr. 在脑海中；凭想象（in your mind's eye） | **in your mind's eye** uh and let's assume a |
+| phr. in one's mind's eye | /ɪn wʌnz ˈmaɪndz aɪ/ | phr. 在脑海中；凭想象（in your mind's eye） | **in your mind's eye** and let's assume a |
 | phr. on the road | /ɑn ðə ˈroʊd/ | phr. 在路上；常年出差奔波（此处指跑公司做调研） | went out **on the road** so much right if i |
 
 ## Sentences
