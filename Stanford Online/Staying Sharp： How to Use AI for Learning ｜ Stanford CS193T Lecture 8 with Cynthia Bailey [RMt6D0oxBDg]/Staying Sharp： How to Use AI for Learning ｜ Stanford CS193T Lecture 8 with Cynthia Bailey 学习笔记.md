@@ -2,9 +2,9 @@
 
 > 来源：Stanford Online / Staying Sharp： How to Use AI for Learning ｜ Stanford CS193T Lecture 8 with Cynthia Bailey（RMt6D0oxBDg）
 
-**背景**：这是斯坦福 CS193T《Thinking with AI》的第 8 讲，讲者 Cynthia Bailey 是斯坦福计算机系高级讲师，也曾在美国参议院做过 AI 政策研究员。本讲只回答一个问题：你用 AI 的方式，到底是在帮你学，还是在悄悄替你学？她先梳理 AI 在学习里能扮演的角色（概念讲解者、练习题生成器、评分者、无障碍辅助），提出判断标准——好的 AI 用法应该让你在一件事上花更多时间、更费劲、挣扎得更多，就像一位好的私人教练。接着她介绍布鲁姆分类法（Bloom's Taxonomy）、迁移（transfer）、有成效的挣扎（productive struggle）和期望失败（expectation failure），示范怎么给 AI 写提示词让它来挑战你；最后落到三件可操作的事：记一份 AI 依赖日志、划定自己的「不可外包区」、把 AI 使用像营养成分表一样具体地披露出去。
+**背景**：这是斯坦福 CS193T《Thinking with AI》第 8 讲，讲者 Cynthia Bailey 是斯坦福计算机系高级讲师，曾任美国参议院 AI 政策研究员。本讲只回答一个问题：你用 AI 的方式，是在帮你学，还是悄悄替你学？她梳理 AI 在学习里的角色，提出判断标准——好的用法让你更费劲、挣扎得更多，像一位好的私人教练；再借布鲁姆分类法、学习迁移、有益的挣扎与期望失败，示范如何让 AI 挑战你；最后落到三件事：记 AI 依赖日志、划定不可外包区、像营养成分表一样具体披露 AI 使用。
 
-**字幕说明**：字幕为用户提供的 `new-sub.srt`，经 `new-sub.refined.srt` 精修（B1 分块：英文槽 1–1170、中文槽 1171–2340，时间轴逐条一致；英文改 139 条、中文改 272 条）。表中「原文句子」一律照抄精修后的英文槽，保持原字幕全小写、句末不打标点的口语体；原字幕为自动字幕，仍有 15 条听音存疑未改（如 74 条 `my list is completely comprehensive` 疑漏 not、893 条 `we used Codd` 疑为 Claude、1043 条 `copilot in order to copyright`），照录原文并在括注处指出；另有 3 条整条只有语气词（510 / 819 / 1147）按精修规则保留原样。
+**字幕说明**：字幕为用户提供的 `new-sub.srt`，经 `new-sub.refined.srt` 精修（B1 分块：英文槽 1–1170、中文槽 1171–2340，时间轴逐条一致；英文改 138 条、中文改 299 条）。表中「原文句子」一律照抄精修后的英文槽，保持原字幕全小写、句末不打标点的口语体；原字幕为自动字幕，仍有 33 行听音存疑未改（如 73 条 `my list is completely comprehensive` 疑漏 not、893 条 `code` 疑为 Claude Code 的后半、1042–1043 条 `copilot in order to copyright` 疑为 copy edit 的口吃重复），照录原文并在讲解处指出；另有 3 条整条只有语气词（508 `mm hmm` / 973 `um` / 1147 `you know`）按精修规则保留原样。
 
 ## Words
 
@@ -46,7 +46,7 @@
 | manuscript | /ˈmænjəskrɪpt/ | n. 稿件；手稿（此处指要交给期刊的论文稿） | copy edit the **manuscript** |
 | periodically | /ˌpɪriˈɑdɪkli/ | adv. 定期地；时不时（此处指定期回头翻看自己的依赖日志） | and then you want to **periodically** review |
 | delegate | /ˈdɛləɡeɪt/ | v. 委托；交出去（此处指把哪些事交给 AI 做） | things that you will not **delegate** to AI |
-| sophisticated | /səˈfɪstəkeɪtɪd/ | adj. 高阶的；精深的（此处指布鲁姆分类法里更高级的认知层级） | really pushing into those more **sophisticated** levels |
+| sophisticated | /səˈfɪstɪkeɪtɪd/ | adj. 高阶的；精深的（此处指布鲁姆分类法里更高级的认知层级） | really pushing into those more **sophisticated** levels |
 | circumvent | /ˌsɜrkəmˈvɛnt/ | v. 绕过；规避（此处指绕开学习本身） | egregiously **circumventing** learning |
 | obligation | /ˌɑbləˈɡeɪʃən/ | n. 义务感；责任感（此处指报了班就觉得必须去的那种感觉） | sense of **obligation** right |
 | revisit | /riˈvɪzɪt/ | v. 回头再谈；重温（此处指把之前的话题再过一遍） | that we needed to **revisit** it |
@@ -68,7 +68,7 @@
 | phr. take full responsibility | /teɪk fʊl rɪˌspɑnsəˈbɪləti/ | phr. 承担全部责任（此处指作者对全文内容负全责） | the authors **take full responsibility** |
 | phr. level playing field | /ˈlɛvəl ˈpleɪɪŋ fild/ | phr. 人人平等的局面；公平的赛场（此处指大家都按同一套规矩披露） | **level playing field** that everyone is disclosing things |
 | phr. through no fault of your own | /θru noʊ fɔlt əv jʊr oʊn/ | phr. 并非自己的过错；怪不得你（此处指延期不是你的问题） | **through no fault of your own** because you were |
-| phr. a bit of a stretch | /ə ˈbɪt əv ə ˈstrɛtʃ/ | phr. 有点牵强；说过头了（此处指自己也清楚那段站不住） | I knew that part was **a bit of a stretch** |
+| phr. a bit of a stretch | /ə ˈbɪt əv ə ˈstrɛtʃ/ | phr. 有点牵强；说过头了（此处指自己也清楚那段站不住） | I kind of knew that part was **a bit of a stretch** |
 | phr. moving target | /ˈmuvɪŋ ˈtɑrɡət/ | phr. 移动的靶子；不断变化的标准（此处指「负责任地用 AI」的标准会随经验变化） | that responsible use of AI is a **moving target** |
 | phr. call attention to | /kɔl əˈtɛnʃən tu/ | phr. 引起（别人）对……的注意（此处指让大家都盯着你一个人） | **calling attention to** something if you're |
 | phr. build trust | /bɪld trʌst/ | phr. 建立信任（此处指让学生相信老师是为他们好） | which is to **build trust** that as instructors |
