@@ -26,8 +26,8 @@
 | sufficient | /səˈfɪʃənt/ | adj. 足够的（此处指安全与监控尚未达到的程度） | to a **sufficient** degree |
 | primitive | /ˈprɪmətɪv/ | adj. 初级的（此处指技术或社会尚未成熟） | If we are **primitive** |
 | guidance | /ˈɡaɪdəns/ | n. 指导（此处指 AI 发展需要的规则引导） | of course we need the **guidance**, the rules |
-| etiquette | /ˈɛtɪkət/ | n. 礼仪；规范（此处指道路社会形成的行为规则） | Okay, you have to create the rules and the manners, the **etiquette**. |
-| protect | /prəˈtɛkt/ | v. 保护（此处指用技术防护网络攻击） | We have to **protect** the cyber attack by the technology |
+| etiquette | /ˈɛtɪkət/ | n. 礼仪；规范（此处指交通参与者遵守的行为规则） | Okay, you have to create the rules and the manners, the **etiquette**. |
+| address | /əˈdrɛs/ | v. 处理；应对（此处指处理人工智能安全问题） | that there are issues on AI safety that will need to be solved and **addressed**. |
 | capable | /ˈkeɪpəbəl/ | adj. 有能力的（此处指具备执行能力的 AI 智能体） | So it's not just a **capable** AI agent. |
 | immoral | /ɪˈmɔrəl/ | adj. 不道德的（此处指 AI 不应做的事） | not to do **immoral** stuff. |
 | ecosystem | /ˈikoʊˌsɪstəm/ | n. 生态系统（此处指软银投资的 AI 企业网络） | I create an **ecosystem** |
@@ -43,7 +43,7 @@
 | debate | /dɪˈbeɪt/ | v. 讨论；辩论（此处指与 AI 交换观点） | You can **debate**, right? |
 | brainstorm | /ˈbreɪnˌstɔrm/ | v. 集思广益（此处指和 AI 一起发散想法） | **Brainstorm**. It's my thought mate now. |
 | proportionate | /prəˈpɔrʃənət/ | adj. 成比例的（此处指成果与梦想规模相对应） | Okay, the result is **proportionate** to your dream. |
-| achievement | /əˈtʃivmənt/ | n. 成就（此处指目标实现的程度） | you still get 70% **achievement**. |
+| setback | /ˈsɛtˌbæk/ | n. 挫折（此处指孙正义投资生涯中经历的失利） | he's had way more triumphs than **setbacks**. |
 | revise | /rɪˈvaɪz/ | v. 修订（此处指每天更新十年战略计划） | and the next day, we **revise**. |
 | adjust | /əˈdʒʌst/ | v. 调整（此处指根据新信息修改计划） | We have to **adjust** a lot. |
 | resilient | /rɪˈzɪliənt/ | adj. 有韧性的（此处指孙正义面对挫折仍能恢复前进） | and he is incredibly **resilient**. |
@@ -53,24 +53,24 @@
 
 ## 二、词组 Phrases
 
-| 词组 | 美式音标 | 中文释义 | 原文句子 |
+| 单词 | 美式音标 | 中文释义 | 原文句子 |
 | --- | --- | --- | --- |
-| phr. on the forefront of | /ɑn ðə ˈfɔrˌfrʌnt əv/ | phr. 处于前沿（此处指企业走在 AI 应用前面） | and they really need to be **on the forefront of** it. |
+| phr. over time | /ˈoʊvər taɪm/ | phr. 随着时间推移（此处指从长期来看孙正义的投资成绩） | Of course, and **over time** |
 | phr. climb over | /klaɪm ˈoʊvər/ | phr. 克服（此处指企业跨过 AI 落地的门槛） | So every company needs to **climb over** this activation barrier, right? |
 | phr. pull it off | /pʊl ɪt ɔf/ | phr. 成功做到（此处指企业成功完成 AI 转型） | Two, not everybody will be able to **pull it off**. |
 | phr. compete away | /kəmˈpit əˈweɪ/ | phr. 通过竞争挤掉（此处指竞争侵蚀已创造的价值） | It won't all get **competed away** |
 | phr. differential advantage | /ˌdɪfəˈrɛnʃəl ədˈvæntɪdʒ/ | phr. 差异化优势（此处指更善于创造价值带来的优势） | and maybe hopefully we have some **differential advantage** in creating that value |
 | phr. in charge | /ɪn tʃɑrdʒ/ | phr. 负责（此处指被安排领导 AI 项目的人） | think very carefully about who you're putting **in charge**. |
 | phr. play out | /pleɪ aʊt/ | phr. 展开；发展（此处指持续观察 AI 变化） | I'm hoping you'll agree to be a regular on the show as this all **plays out**. |
-| phr. pay attention to | /peɪ əˈtɛnʃən tu/ | phr. 密切关注（此处指关注企业借贷成本） | and we're paying super close **attention to** it. |
+| phr. in effect | /ɪn ɪˈfɛkt/ | phr. 实际上（此处指早年少数人意识到的 AI 安全问题如今已广为人知） | Well, now, **in effect** |
 | phr. come out | /kʌm aʊt/ | phr. 发布；出现（此处指最新就业报告公布） | Jobs report was a little bit weak the last one that **came out**, but more broadly |
 | phr. point of view | /pɔɪnt əv vju/ | phr. 观点；角度（此处指从 Blackstone 的观察角度） | And from our **point of view** |
 | phr. show up | /ʃoʊ ʌp/ | phr. 显现（此处指投资支出开始体现为收入） | So it feels like the spend is starting to **show up** |
 | phr. dive in | /daɪv ɪn/ | phr. 深入探讨（此处指开始介绍受访者之前） | just a little bit of your bio before we **dive in**. |
 | phr. track record | /træk ˈrɛkərd/ | phr. 过往业绩（此处指孙正义以往投资表现） | doesn't have anything to do with your **track record**. |
 | phr. what's next | /wʌts nɛkst/ | phr. 接下来会发生什么（此处指未来技术机会） | on **what's next**. |
-| phr. warm up | /wɔrm ʌp/ | phr. 热身（此处指此前经历只是未来行动的准备） | a **warm up** |
-| phr. by itself | /baɪ ɪtˈsɛlf/ | phr. 独自地（此处指 AI 自行创新技术） | new technology by **itself**, right? |
+| phr. warm-up | /ˈwɔrmˌʌp/ | phr. 热身（此处指此前经历只是未来行动的准备） | a **warm up** |
+| phr. by itself | /baɪ ɪtˈsɛlf/ | phr. 独自地（此处指 AI 自行创新技术） | new technology **by itself**, right? |
 | phr. no matter what | /noʊ ˈmætər wʌt/ | phr. 无论如何（此处指对 AI 智能程度的判断） | **No matter what**, how you define if the AI becomes ten thousand times smarter |
 | phr. get out of | /ɡɛt aʊt əv/ | phr. 从……获得（此处指从生活中得到成就感） | and what you and I probably **get out of** life is achievement |
 | phr. slow down | /sloʊ daʊn/ | phr. 放慢（此处指放慢技术发展速度） | I'm on the side of not really **slowing down**. |
